@@ -13,7 +13,7 @@ requests>=2.34.2
 
 rich>=15.0.0
 watchdog>=6.0.0
-PyYAML>=6.0.4
+PyYAML>=6.0.5
 
 maturin>=1.15.0
 
